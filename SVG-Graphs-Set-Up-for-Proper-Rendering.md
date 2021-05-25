@@ -1,8 +1,8 @@
-## # Fonts:
+## Fonts:
 
 If you need a special font in your svg graphs, install the font needed into your windows font folder by dragging the fonts in. Inkscape will then recognize the font and make it available. Upon loading this into your html the font will likely _not _render.
 
-### ## To Ensure your Special Font Renders in the Browser
+### To Ensure your Special Font Renders in the Browser
 
 Inside Inkscape: 
 
