@@ -2,5 +2,7 @@
 
 ### Inserting Unicode into the html:
 
-Example: _&#223;_ stands for _ß_.
+Example: "_&#223;_" stands for &#223;
+
+
  
