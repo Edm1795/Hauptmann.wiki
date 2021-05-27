@@ -1,4 +1,4 @@
-## Use Unicode to insert special symbols
+Insert special characters by using Unicode. 
 
 ### Inserting Unicode into the html:
 
