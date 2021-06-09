@@ -1,6 +1,4 @@
-### Procedure for Making SVG Files
-
-Points to apply:
+### Points to apply:
 
 1. Use correct background colour (dark maroon)
 2. Use correct font colour (off white)
